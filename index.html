@@ -1,0 +1,1405 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>断られた現場、引き受けます。｜一側足場専門 | 株式会社N-stage</title>
+<meta name="description" content="狭小地・難所の足場工事は株式会社N-stageの一側足場専門部門へ。隣家との隙間30cmでも対応。鳶-1グランプリ優勝経験のある職人が、他社で断られた現場を引き受けます。関東一円対応。">
+<meta property="og:title" content="断られた現場、引き受けます。｜一側足場専門 | 株式会社N-stage">
+<meta property="og:description" content="他社で断られた狭小地こそ、私たちの十八番。一側足場専門 / 関東一円 / 24時間LINE対応">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700;900&family=Noto+Serif+JP:wght@700;900&family=Bebas+Neue&display=swap" rel="stylesheet">
+<style>
+  *,*::before,*::after { margin:0; padding:0; box-sizing:border-box; }
+
+  :root {
+    --primary:    #003CAB;     /* N-stage 紺 */
+    --primary-d:  #00267D;
+    --primary-l:  #143E91;
+    --primary-bg: #F0F4FA;
+    --accent:     #EF4949;     /* N-stage 赤 */
+    --accent-d:   #C73838;
+    --warning:    #FFB300;
+    --line-green: #06C755;
+    --line-green-d:#00B248;
+    --dark:       #0D0D0D;
+    --gray-1:     #303030;
+    --gray:       #515151;
+    --gray-l:     #8C95A1;
+    --line-c:     #E5E9EC;
+    --bg-warm:    #FAF9F5;
+  }
+
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Noto Sans JP', "Hiragino Kaku Gothic ProN", sans-serif;
+    color: var(--gray-1);
+    background: #FFFFFF;
+    line-height: 1.8;
+    font-weight: 400;
+    -webkit-font-smoothing: antialiased;
+  }
+  img { max-width: 100%; display: block; }
+  a { color: inherit; }
+
+  /* ============ TOP BAR ============ */
+  .top-bar {
+    background: var(--accent);
+    color: #fff;
+    text-align: center;
+    padding: 8px 16px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+  }
+  .top-bar b { color: #FFE082; }
+
+  /* ============ HEADER ============ */
+  header {
+    background: #fff;
+    border-bottom: 3px solid var(--primary);
+    position: sticky; top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+  }
+  .header-inner {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 14px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+  }
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    text-decoration: none;
+    color: var(--primary-d);
+  }
+  .logo img { height: 44px; }
+  .logo-text { line-height: 1.2; }
+  .logo-text .parent {
+    font-size: 0.65rem;
+    color: var(--gray-l);
+    letter-spacing: 0.2em;
+    margin-bottom: 4px;
+  }
+  .logo-text .sub-title {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 1.05rem;
+    font-weight: 900;
+    color: var(--primary-d);
+    letter-spacing: 0.08em;
+  }
+  .logo-text .sub-title b {
+    color: var(--accent);
+  }
+  .header-contact {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+  }
+  .header-tel {
+    text-align: right;
+    line-height: 1.2;
+  }
+  .header-tel .num {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: var(--primary-d);
+    text-decoration: none;
+    letter-spacing: 0.02em;
+  }
+  .header-tel .num::before { content: "☎ "; font-size: 1.1rem; }
+  .header-tel .sub { font-size: 0.7rem; color: var(--gray); margin-top: 2px; }
+
+  .btn-line {
+    background: var(--line-green);
+    color: #fff;
+    padding: 12px 22px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 0.85rem;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(6,199,85,0.4);
+    transition: all 0.3s;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    line-height: 1.3;
+  }
+  .btn-line:hover { background: var(--line-green-d); transform: translateY(-2px); }
+  .btn-line small {
+    display: block;
+    font-size: 0.65rem;
+    font-weight: 400;
+    margin-bottom: 2px;
+    opacity: 0.95;
+  }
+
+  /* ============ NAV ============ */
+  nav {
+    background: var(--primary-d);
+    color: #fff;
+  }
+  .nav-inner {
+    max-width: 1280px;
+    margin: 0 auto;
+    display: flex;
+    padding: 0 24px;
+  }
+  nav a {
+    flex: 1;
+    text-decoration: none;
+    color: #fff;
+    text-align: center;
+    padding: 14px 8px;
+    font-size: 0.88rem;
+    font-weight: 500;
+    border-right: 1px solid rgba(255,255,255,0.15);
+    transition: all 0.3s;
+    line-height: 1.4;
+  }
+  nav a:last-child { border-right: none; }
+  nav a:hover { background: var(--primary); }
+  nav a.parent-link {
+    background: rgba(255,255,255,0.1);
+    color: #FFD180;
+    font-weight: 700;
+  }
+  .hamburger { display: none; }
+
+  /* ============ HERO ============ */
+  .hero {
+    position: relative;
+    background:
+      linear-gradient(135deg, rgba(0,38,125,0.94) 0%, rgba(0,60,171,0.85) 100%),
+      url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><defs><pattern id='g' width='30' height='30' patternUnits='userSpaceOnUse'><path d='M 30 0 L 0 0 0 30' fill='none' stroke='%23ffffff' stroke-width='0.3' opacity='0.4'/></pattern></defs><rect width='100%25' height='100%25' fill='url(%23g)'/></svg>") center/100px 100px;
+    color: #fff;
+    padding: 80px 24px;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: "";
+    position: absolute;
+    top: -100px; right: -100px;
+    width: 500px; height: 500px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(239,73,73,0.2) 0%, transparent 70%);
+  }
+  .hero-inner {
+    max-width: 1280px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+    gap: 48px;
+    align-items: center;
+    position: relative;
+    z-index: 2;
+  }
+  .hero-tag {
+    display: inline-block;
+    background: var(--accent);
+    color: #fff;
+    padding: 8px 20px;
+    border-radius: 50px;
+    font-size: 0.78rem;
+    font-weight: 900;
+    margin-bottom: 24px;
+    letter-spacing: 0.1em;
+    box-shadow: 0 4px 12px rgba(239,73,73,0.4);
+  }
+  .hero h1 {
+    font-family: 'Noto Serif JP', serif;
+    font-size: clamp(2rem, 6vw, 4.2rem);
+    font-weight: 900;
+    line-height: 1.35;
+    letter-spacing: 0.02em;
+    margin-bottom: 28px;
+  }
+  .hero h1 b {
+    color: #FFD180;
+    background: linear-gradient(transparent 60%, rgba(239,73,73,0.4) 60%);
+  }
+  .hero-sub {
+    font-size: 1.1rem;
+    line-height: 2;
+    margin-bottom: 36px;
+    color: rgba(255,255,255,0.95);
+  }
+  .hero-bullets {
+    list-style: none;
+    margin-bottom: 36px;
+  }
+  .hero-bullets li {
+    padding: 12px 0 12px 36px;
+    position: relative;
+    font-weight: 500;
+    color: #fff;
+    border-bottom: 1px dashed rgba(255,255,255,0.2);
+  }
+  .hero-bullets li::before {
+    content: "✓";
+    position: absolute;
+    left: 0; top: 50%;
+    transform: translateY(-50%);
+    width: 28px; height: 28px;
+    background: var(--accent);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 900;
+    font-size: 0.85rem;
+  }
+  .hero-cta-row {
+    display: flex; gap: 14px; flex-wrap: wrap;
+  }
+  .btn-tel-big {
+    background: #fff;
+    color: var(--primary-d);
+    padding: 18px 28px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: 900;
+    transition: all 0.3s;
+    text-align: center;
+    line-height: 1.3;
+    border: 3px solid #fff;
+  }
+  .btn-tel-big:hover { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .btn-tel-big .num {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.8rem;
+    display: block;
+    letter-spacing: 0.02em;
+  }
+  .btn-tel-big small { font-size: 0.72rem; font-weight: 500; }
+
+  .btn-line-big {
+    background: var(--line-green);
+    border: 3px solid var(--line-green);
+    color: #fff;
+    padding: 18px 28px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: 900;
+    transition: all 0.3s;
+    text-align: center;
+    line-height: 1.3;
+    box-shadow: 0 6px 16px rgba(6,199,85,0.4);
+  }
+  .btn-line-big:hover { background: var(--line-green-d); transform: translateY(-3px); }
+  .btn-line-big .main {
+    font-size: 1.15rem;
+    display: block;
+    letter-spacing: 0.05em;
+  }
+  .btn-line-big small { font-size: 0.7rem; font-weight: 500; opacity: 0.95; }
+
+  /* Hero visual - scaffolding silhouette */
+  .hero-visual {
+    position: relative;
+    aspect-ratio: 4/5;
+  }
+  .visual-card {
+    position: absolute;
+    inset: 0;
+    background:
+      linear-gradient(135deg, rgba(255,255,255,0.08), rgba(255,255,255,0.02));
+    border: 2px solid rgba(255,255,255,0.2);
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+    padding: 40px 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+  }
+  .visual-card .big {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(4rem, 10vw, 7rem);
+    color: var(--accent);
+    line-height: 1;
+    margin-bottom: 8px;
+    font-weight: 900;
+  }
+  .visual-card .label {
+    font-size: 0.85rem;
+    letter-spacing: 0.2em;
+    color: rgba(255,255,255,0.9);
+    margin-bottom: 30px;
+  }
+  .visual-card .text {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 1.4rem;
+    font-weight: 900;
+    line-height: 1.6;
+    color: #fff;
+  }
+  .visual-card .text b {
+    color: #FFD180;
+    border-bottom: 2px solid var(--accent);
+  }
+
+  /* ============ SECTIONS COMMON ============ */
+  section { padding: 80px 24px; }
+  .container { max-width: 1280px; margin: 0 auto; }
+  .section-title {
+    text-align: center;
+    margin-bottom: 60px;
+  }
+  .section-title .en {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1rem;
+    color: var(--accent);
+    letter-spacing: 0.4em;
+    margin-bottom: 8px;
+    font-weight: 700;
+  }
+  .section-title h2 {
+    font-family: 'Noto Serif JP', serif;
+    font-size: clamp(1.7rem, 3.5vw, 2.6rem);
+    font-weight: 900;
+    color: var(--primary-d);
+    line-height: 1.4;
+  }
+  .section-title h2 b { color: var(--accent); }
+  .section-title h2 .underline {
+    background: linear-gradient(transparent 60%, rgba(239,73,73,0.25) 60%);
+  }
+
+  /* ============ TROUBLE (お悩み) ============ */
+  .trouble {
+    background: var(--primary-bg);
+  }
+  .trouble-list {
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  .trouble-card {
+    background: #fff;
+    padding: 24px 30px;
+    border-radius: 12px;
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    box-shadow: 0 4px 12px rgba(0,60,171,0.08);
+    border-left: 6px solid var(--accent);
+    position: relative;
+  }
+  .trouble-card .check {
+    background: var(--accent);
+    color: #fff;
+    width: 44px; height: 44px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 900;
+    font-size: 1rem;
+    flex-shrink: 0;
+  }
+  .trouble-card p {
+    font-size: 1.05rem;
+    font-weight: 500;
+    color: var(--gray-1);
+    line-height: 1.7;
+  }
+  .trouble-card p b {
+    color: var(--accent-d);
+    background: linear-gradient(transparent 60%, #FFF3D6 60%);
+    padding: 0 4px;
+  }
+
+  .trouble-arrow {
+    text-align: center;
+    font-size: 2rem;
+    color: var(--accent);
+    margin: 24px 0;
+    font-weight: 900;
+  }
+
+  .trouble-solution {
+    background: var(--primary-d);
+    color: #fff;
+    padding: 36px 40px;
+    border-radius: 16px;
+    text-align: center;
+    max-width: 900px;
+    margin: 0 auto;
+    box-shadow: 0 12px 32px rgba(0,38,125,0.3);
+  }
+  .trouble-solution h3 {
+    font-family: 'Noto Serif JP', serif;
+    font-size: clamp(1.5rem, 3vw, 2.2rem);
+    font-weight: 900;
+    margin-bottom: 8px;
+  }
+  .trouble-solution h3 b { color: #FFD180; }
+  .trouble-solution p {
+    font-size: 1rem;
+    opacity: 0.95;
+  }
+
+  /* ============ WHY (なぜ私たちは引き受けられるのか) ============ */
+  .why-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+  }
+  .why-card {
+    background: #fff;
+    border: 2px solid var(--line-c);
+    border-radius: 16px;
+    padding: 40px 28px;
+    text-align: center;
+    transition: all 0.3s;
+    position: relative;
+  }
+  .why-card:hover {
+    border-color: var(--primary);
+    transform: translateY(-6px);
+    box-shadow: 0 12px 32px rgba(0,60,171,0.15);
+  }
+  .why-num {
+    position: absolute;
+    top: -20px; left: 50%;
+    transform: translateX(-50%);
+    background: var(--accent);
+    color: #fff;
+    padding: 6px 22px;
+    border-radius: 50px;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 1.1rem;
+    letter-spacing: 0.1em;
+    font-weight: 700;
+  }
+  .why-card .icon {
+    width: 80px; height: 80px;
+    background: linear-gradient(135deg, var(--primary), var(--primary-d));
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    margin: 16px auto 24px;
+    color: #fff;
+  }
+  .why-card h3 {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 1.3rem;
+    color: var(--primary-d);
+    margin-bottom: 14px;
+    line-height: 1.5;
+  }
+  .why-card p {
+    font-size: 0.92rem;
+    color: var(--gray);
+    line-height: 1.9;
+  }
+
+  /* ============ SERVICES (一側足場の特徴) ============ */
+  .features {
+    background: var(--primary-bg);
+  }
+  .features-content {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 48px;
+    align-items: center;
+  }
+  .features-visual {
+    background:
+      linear-gradient(135deg, rgba(0,38,125,0.95), rgba(0,60,171,0.85)),
+      url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><defs><pattern id='s' width='15' height='15' patternUnits='userSpaceOnUse'><line x1='0' y1='0' x2='15' y2='0' stroke='%23ffffff' stroke-width='0.5' opacity='0.6'/><line x1='0' y1='0' x2='0' y2='15' stroke='%23ffffff' stroke-width='0.5' opacity='0.6'/></pattern></defs><rect width='100%25' height='100%25' fill='url(%23s)'/></svg>") center/80px 80px;
+    color: #fff;
+    border-radius: 20px;
+    padding: 56px 40px;
+    aspect-ratio: 4/5;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+  }
+  .features-visual .big-num {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(5rem, 12vw, 8rem);
+    color: var(--accent);
+    line-height: 1;
+    font-weight: 900;
+    margin-bottom: 8px;
+    text-shadow: 0 4px 16px rgba(0,0,0,0.3);
+  }
+  .features-visual .unit {
+    font-size: 1rem;
+    color: rgba(255,255,255,0.8);
+    letter-spacing: 0.2em;
+    margin-bottom: 24px;
+  }
+  .features-visual .desc {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 1.3rem;
+    font-weight: 900;
+    line-height: 1.7;
+  }
+  .features-visual .desc b { color: #FFD180; }
+
+  .features-list h3 {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 1.5rem;
+    color: var(--primary-d);
+    margin-bottom: 24px;
+    line-height: 1.5;
+  }
+  .features-list h3 b {
+    color: var(--accent);
+    background: linear-gradient(transparent 60%, rgba(239,73,73,0.2) 60%);
+  }
+  .features-list ul {
+    list-style: none;
+  }
+  .features-list li {
+    background: #fff;
+    border: 1px solid var(--line-c);
+    border-left: 4px solid var(--primary);
+    padding: 16px 20px;
+    margin-bottom: 12px;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    color: var(--gray-1);
+    line-height: 1.7;
+  }
+  .features-list li b { color: var(--primary-d); }
+
+  /* ============ FLOW (流れ) ============ */
+  .flow-list {
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  .flow-item {
+    display: grid;
+    grid-template-columns: 90px 1fr;
+    gap: 24px;
+    padding: 24px 0;
+    align-items: start;
+  }
+  .flow-num {
+    background: linear-gradient(135deg, var(--primary), var(--primary-d));
+    color: #fff;
+    border-radius: 12px;
+    padding: 12px;
+    text-align: center;
+    flex-shrink: 0;
+    font-family: 'Bebas Neue', sans-serif;
+    box-shadow: 0 4px 12px rgba(0,60,171,0.3);
+  }
+  .flow-num .label { font-size: 0.6rem; letter-spacing: 0.3em; opacity: 0.9; }
+  .flow-num .num { font-size: 2rem; font-weight: 900; line-height: 1; margin-top: 4px; }
+  .flow-body {
+    background: var(--bg-warm);
+    padding: 22px 28px;
+    border-radius: 12px;
+    border-left: 4px solid var(--accent);
+  }
+  .flow-body h3 {
+    font-size: 1.15rem;
+    margin-bottom: 8px;
+    color: var(--primary-d);
+    font-weight: 700;
+  }
+  .flow-body p {
+    font-size: 0.92rem;
+    color: var(--gray);
+    line-height: 1.85;
+  }
+  .flow-body .badge {
+    display: inline-block;
+    background: var(--accent);
+    color: #fff;
+    padding: 2px 10px;
+    border-radius: 12px;
+    font-size: 0.7rem;
+    margin-left: 8px;
+    font-weight: 700;
+  }
+
+  /* ============ AREA ============ */
+  .area-section {
+    background: var(--primary-bg);
+  }
+  .area-main {
+    background: linear-gradient(135deg, var(--primary-d), var(--primary));
+    color: #fff;
+    padding: 36px 40px;
+    border-radius: 16px;
+    text-align: center;
+    margin-bottom: 24px;
+    box-shadow: 0 12px 32px rgba(0,38,125,0.3);
+  }
+  .area-main .main-area {
+    font-family: 'Noto Serif JP', serif;
+    font-size: clamp(1.3rem, 3vw, 1.9rem);
+    font-weight: 900;
+    margin-bottom: 8px;
+  }
+  .area-main .main-detail {
+    font-size: 0.92rem;
+    opacity: 0.95;
+    letter-spacing: 0.05em;
+  }
+  .area-sub {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 10px;
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  .area-item {
+    background: #fff;
+    color: var(--primary-d);
+    padding: 14px 8px;
+    border-radius: 8px;
+    font-weight: 700;
+    font-size: 0.9rem;
+    text-align: center;
+    border: 2px solid var(--primary);
+  }
+
+  /* ============ CASE (こんな現場) ============ */
+  .case-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+  .case-card {
+    background: #fff;
+    border: 2px solid var(--line-c);
+    border-radius: 14px;
+    overflow: hidden;
+    transition: all 0.3s;
+  }
+  .case-card:hover {
+    border-color: var(--accent);
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(239,73,73,0.15);
+  }
+  .case-img {
+    aspect-ratio: 4/3;
+    background: linear-gradient(135deg, #2A2D34, #14171A);
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgba(255,255,255,0.4);
+    font-size: 3rem;
+  }
+  .case-card:nth-child(2) .case-img {
+    background: linear-gradient(135deg, #1A237E, #303F9F);
+  }
+  .case-card:nth-child(3) .case-img {
+    background: linear-gradient(135deg, #BF360C, #E64A19);
+  }
+  .case-body {
+    padding: 22px;
+  }
+  .case-body h3 {
+    font-size: 1.1rem;
+    color: var(--primary-d);
+    margin-bottom: 12px;
+    line-height: 1.5;
+  }
+  .case-body p {
+    font-size: 0.88rem;
+    color: var(--gray);
+    line-height: 1.85;
+  }
+  .case-tag {
+    display: inline-block;
+    background: var(--accent);
+    color: #fff;
+    padding: 3px 12px;
+    border-radius: 4px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+  }
+
+  /* ============ FAQ ============ */
+  .faq-list { max-width: 900px; margin: 0 auto; }
+  .faq-item {
+    background: #fff;
+    border: 1px solid var(--line-c);
+    border-radius: 12px;
+    margin-bottom: 12px;
+    overflow: hidden;
+  }
+  .faq-q {
+    padding: 18px 24px;
+    cursor: pointer;
+    font-weight: 700;
+    color: var(--primary-d);
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    transition: background 0.3s;
+  }
+  .faq-q:hover { background: var(--primary-bg); }
+  .faq-q::before {
+    content: "Q";
+    background: var(--primary);
+    color: #fff;
+    width: 32px; height: 32px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 900;
+    flex-shrink: 0;
+    font-family: 'Bebas Neue', sans-serif;
+  }
+  .faq-q::after {
+    content: "+";
+    margin-left: auto;
+    font-size: 1.4rem;
+    color: var(--gray-l);
+    transition: transform 0.3s;
+  }
+  .faq-item.open .faq-q::after { transform: rotate(45deg); }
+  .faq-a {
+    padding: 0 24px;
+    max-height: 0;
+    overflow: hidden;
+    transition: all 0.3s;
+    color: var(--gray);
+    font-size: 0.92rem;
+    line-height: 1.9;
+  }
+  .faq-item.open .faq-a {
+    padding: 0 24px 20px 70px;
+    max-height: 500px;
+  }
+
+  /* ============ CTA SECTION ============ */
+  .cta-section {
+    background: linear-gradient(135deg, var(--primary), var(--primary-d));
+    color: #fff;
+    text-align: center;
+  }
+  .cta-section h2 {
+    font-family: 'Noto Serif JP', serif;
+    font-size: clamp(1.6rem, 3vw, 2.4rem);
+    margin-bottom: 16px;
+    font-weight: 900;
+  }
+  .cta-section h2 b { color: #FFD180; }
+  .cta-section p { font-size: 1.05rem; margin-bottom: 32px; opacity: 0.95; }
+  .cta-row { display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; }
+  .cta-tel {
+    background: #fff;
+    color: var(--primary-d);
+    padding: 22px 38px;
+    border-radius: 12px;
+    text-decoration: none;
+    text-align: center;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.25);
+  }
+  .cta-tel .num {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 2.2rem;
+    font-weight: 900;
+    display: block;
+    line-height: 1;
+  }
+  .cta-tel .sub { font-size: 0.78rem; margin-top: 6px; color: var(--gray); }
+  .cta-line {
+    background: var(--line-green);
+    color: #fff;
+    padding: 22px 38px;
+    border-radius: 12px;
+    text-decoration: none;
+    text-align: center;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.25);
+    transition: all 0.3s;
+  }
+  .cta-line:hover { background: var(--line-green-d); transform: translateY(-2px); }
+  .cta-line .num { font-size: 1.3rem; font-weight: 900; display: block; }
+  .cta-line .sub { font-size: 0.78rem; margin-top: 6px; opacity: 0.95; }
+
+  /* ============ PARENT LINK BANNER ============ */
+  .parent-banner {
+    background: var(--bg-warm);
+    padding: 60px 24px;
+    text-align: center;
+  }
+  .parent-banner .label {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 0.9rem;
+    color: var(--gray);
+    letter-spacing: 0.4em;
+    margin-bottom: 16px;
+  }
+  .parent-banner h2 {
+    font-family: 'Noto Serif JP', serif;
+    font-size: clamp(1.4rem, 2.5vw, 1.9rem);
+    color: var(--primary-d);
+    margin-bottom: 16px;
+    line-height: 1.6;
+  }
+  .parent-banner p {
+    color: var(--gray);
+    margin-bottom: 24px;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .parent-link-btn {
+    display: inline-block;
+    background: #fff;
+    color: var(--primary-d);
+    padding: 16px 32px;
+    border: 2px solid var(--primary);
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 700;
+    transition: all 0.3s;
+  }
+  .parent-link-btn:hover {
+    background: var(--primary);
+    color: #fff;
+  }
+
+  /* ============ FOOTER ============ */
+  footer {
+    background: var(--dark);
+    color: rgba(255,255,255,0.85);
+    padding: 60px 24px 24px;
+  }
+  .footer-inner { max-width: 1280px; margin: 0 auto; }
+  .footer-grid {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr 1fr;
+    gap: 40px;
+    margin-bottom: 40px;
+  }
+  .footer-grid h4 {
+    color: #fff;
+    font-size: 1rem;
+    margin-bottom: 14px;
+    font-weight: 700;
+  }
+  .footer-grid ul { list-style: none; }
+  .footer-grid ul li { padding: 5px 0; font-size: 0.85rem; }
+  .footer-grid a { color: rgba(255,255,255,0.7); text-decoration: none; }
+  .footer-grid a:hover { color: var(--accent); }
+  .footer-info p {
+    font-size: 0.88rem;
+    line-height: 1.9;
+    color: rgba(255,255,255,0.7);
+    margin-bottom: 8px;
+  }
+  .footer-info .logo img { height: 40px; margin-bottom: 12px; filter: brightness(1.5); }
+  .footer-bottom {
+    border-top: 1px solid rgba(255,255,255,0.1);
+    padding-top: 22px;
+    text-align: center;
+    font-size: 0.75rem;
+    color: rgba(255,255,255,0.4);
+    letter-spacing: 0.05em;
+  }
+
+  /* ============ FLOATING CTA (mobile) ============ */
+  .floating-cta {
+    position: fixed;
+    bottom: 0; left: 0; right: 0;
+    background: #fff;
+    border-top: 1px solid var(--line-c);
+    box-shadow: 0 -4px 16px rgba(0,0,0,0.1);
+    padding: 10px 14px;
+    display: none;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    z-index: 50;
+  }
+  .floating-cta a {
+    padding: 13px;
+    text-align: center;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 0.9rem;
+  }
+  .floating-cta .tel { background: var(--primary-d); color: #fff; }
+  .floating-cta .line { background: var(--line-green); color: #fff; }
+
+  /* ============ RESPONSIVE ============ */
+  @media (max-width: 980px) {
+    .header-inner { flex-wrap: wrap; }
+    .header-tel { display: none; }
+    nav { display: none; }
+    .hamburger {
+      display: block; cursor: pointer; padding: 8px;
+    }
+    .hamburger span {
+      display: block; width: 26px; height: 3px;
+      background: var(--primary-d); margin: 5px 0; border-radius: 2px;
+    }
+    .hero { padding: 50px 20px 70px; }
+    .hero-inner, .features-content {
+      grid-template-columns: 1fr;
+      gap: 32px;
+    }
+    .why-grid, .case-grid {
+      grid-template-columns: 1fr 1fr;
+    }
+    .area-sub { grid-template-columns: repeat(3, 1fr); }
+    .footer-grid { grid-template-columns: 1fr 1fr; gap: 32px; }
+    .floating-cta { display: grid; }
+    body { padding-bottom: 70px; }
+    section { padding: 50px 18px; }
+  }
+  @media (max-width: 600px) {
+    .why-grid, .case-grid { grid-template-columns: 1fr; }
+    .area-sub { grid-template-columns: 1fr 1fr; }
+    .footer-grid { grid-template-columns: 1fr; }
+    .hero-visual { aspect-ratio: 5/3; }
+  }
+</style>
+</head>
+<body>
+
+<!-- Top Bar -->
+<div class="top-bar">
+  🛠 <b>狭小地・難所 専門</b>　他社で断られた現場こそ、私たちの十八番。LINE で写真送るだけ・24時間受付中
+</div>
+
+<!-- Header -->
+<header>
+  <div class="header-inner">
+    <a href="#" class="logo">
+      <img src="logo.png" alt="株式会社N-stage">
+      <div class="logo-text">
+        <div class="parent">N-STAGE COMPANY</div>
+        <div class="sub-title"><b>一側足場</b> 専門サイト</div>
+      </div>
+    </a>
+    <div class="header-contact">
+      <div class="header-tel">
+        <a href="tel:09012677888" class="num">090-1267-7888</a>
+        <div class="sub">24時間 LINE 受付・通話無料</div>
+      </div>
+      <a href="https://lin.ee/88uOa6O" target="_blank" rel="noopener" class="btn-line">
+        <small>📱 写真送信OK</small>
+        LINE@で<br>無料見積もり
+      </a>
+      <div class="hamburger" onclick="toggleMenu()">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- Nav -->
+<nav>
+  <div class="nav-inner">
+    <a href="#trouble">こんなお悩み</a>
+    <a href="#why">選ばれる理由</a>
+    <a href="#features">一側足場の特徴</a>
+    <a href="#case">対応事例</a>
+    <a href="#flow">ご依頼の流れ</a>
+    <a href="#area">対応エリア</a>
+    <a href="#faq">よくある質問</a>
+    <a href="https://n-stage.company/" class="parent-link" target="_blank" rel="noopener">親サイトへ ↗</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-inner">
+    <div>
+      <div class="hero-tag">🏗 一側足場 専門部隊</div>
+      <h1>
+        <b>断られた現場、</b><br>
+        引き受けます。
+      </h1>
+      <p class="hero-sub">
+        「物理的に組めない」「うちじゃ無理」と他社に断られた狭小地・難所こそ、私たちの十八番。
+        鳶-1グランプリ優勝経験の職人が、不可能を可能にします。
+      </p>
+      <ul class="hero-bullets">
+        <li>隣家との隙間 <b style="color:#FFD180;">30cmから</b> 組立可能</li>
+        <li>外壁1面だけ → <b style="color:#FFD180;">必要な面だけ</b> ピンポイント施工</li>
+        <li>元請け様からのご依頼 <b style="color:#FFD180;">最短翌日</b> 着工</li>
+        <li>LINE で現場写真を送るだけ <b style="color:#FFD180;">即日見積もり</b></li>
+      </ul>
+      <div class="hero-cta-row">
+        <a href="tel:09012677888" class="btn-tel-big">
+          <span class="num">☎ 090-1267-7888</span>
+          <small>24時間受付・通話無料</small>
+        </a>
+        <a href="https://lin.ee/88uOa6O" target="_blank" rel="noopener" class="btn-line-big">
+          <span class="main">💬 LINE で写真送信</span>
+          <small>即日見積もり・電話不要</small>
+        </a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="visual-card">
+        <div class="big">30cm</div>
+        <div class="label">FROM</div>
+        <div class="text">
+          <b>狭小地・難所</b> の<br>
+          足場工事 専門
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TROUBLE -->
+<section class="trouble" id="trouble">
+  <div class="container">
+    <div class="section-title">
+      <div class="en">YOUR TROUBLES</div>
+      <h2>こんな<b class="underline">お悩み</b>はありませんか？</h2>
+    </div>
+    <div class="trouble-list">
+      <div class="trouble-card">
+        <div class="check">✓</div>
+        <p>隣の家との隙間が狭すぎて、いつもの足場屋に <b>「物理的に組めない」と断られた</b></p>
+      </div>
+      <div class="trouble-card">
+        <div class="check">✓</div>
+        <p>何社にも見積もりを依頼したが、 <b>狭小地のためか軒並み断られている</b></p>
+      </div>
+      <div class="trouble-card">
+        <div class="check">✓</div>
+        <p>外壁の <b>一面だけ</b> 直したいのに、家全体を囲む足場代を見積もられて<b>予算オーバー</b></p>
+      </div>
+      <div class="trouble-card">
+        <div class="check">✓</div>
+        <p>工期が迫っていて、 <b>急ぎで対応してくれる業者</b> が見つからない</p>
+      </div>
+    </div>
+    <div class="trouble-arrow">▼ そのお悩み、解決できます ▼</div>
+    <div class="trouble-solution">
+      <h3>一側足場専門の <b>N-stage</b> なら<br>すべて解決できます</h3>
+      <p>関東一円対応・LINE で写真を送るだけで即日見積もり可能</p>
+    </div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section id="why">
+  <div class="container">
+    <div class="section-title">
+      <div class="en">WHY US</div>
+      <h2>なぜ私たちは<b class="underline">断られた現場</b>を<br>引き受けられるのか？</h2>
+    </div>
+    <div class="why-grid">
+      <div class="why-card">
+        <div class="why-num">REASON 01</div>
+        <div class="icon">🏗</div>
+        <h3>一側足場 専門のノウハウ</h3>
+        <p>一般的な足場工事業者がやらない「一側足場（ひとかわあしば）」を専門に手がけて長年。狭小地・特殊地形に対する経験値が違います。</p>
+      </div>
+      <div class="why-card">
+        <div class="why-num">REASON 02</div>
+        <div class="icon">🔧</div>
+        <h3>専用部材を多数保有</h3>
+        <p>30cmの隙間に対応できる細幅部材や、片側固定用の専用金具を保有。他社が「物理的に無理」と言う現場でも、当社の在庫なら可能です。</p>
+      </div>
+      <div class="why-card">
+        <div class="why-num">REASON 03</div>
+        <div class="icon">🏆</div>
+        <h3>鳶-1グランプリ 優勝の職人</h3>
+        <p>現役の鳶職人が施工技術を競う「鳶-1グランプリ」で優勝経験のあるベテラン職人が在籍。安全性・スピード・仕上がりに自信があります。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="features" id="features">
+  <div class="container">
+    <div class="section-title">
+      <div class="en">FEATURES</div>
+      <h2>一側足場 とは<br><b class="underline">必要な面だけ組む</b> 賢い選択</h2>
+    </div>
+    <div class="features-content">
+      <div class="features-list">
+        <h3><b>家全体を囲む</b>大掛かりな足場、本当に必要ですか？</h3>
+        <ul>
+          <li><b>① 部分施工OK</b> ：外壁の1面・2面など、必要な範囲だけ足場を組む</li>
+          <li><b>② コスト削減</b> ：通常足場の <b>半額以下</b> になるケースも</li>
+          <li><b>③ 狭小地対応</b> ：隣家とのスペースが30cmあれば組立可能</li>
+          <li><b>④ 工期短縮</b> ：部材が少ない分、設置・解体が <b>最短1日</b></li>
+          <li><b>⑤ 機動力</b> ：少人数チームで急な現場にも翌日対応</li>
+          <li><b>⑥ 安全基準クリア</b> ：建設業許可取得済・労災対応可</li>
+        </ul>
+      </div>
+      <div class="features-visual">
+        <div class="big-num">50%</div>
+        <div class="unit">COST DOWN</div>
+        <div class="desc">
+          家全体を囲む足場と比べて<br>
+          <b>最大50%のコスト削減</b><br>
+          実例あり
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CASE -->
+<section id="case">
+  <div class="container">
+    <div class="section-title">
+      <div class="en">CASE STUDY</div>
+      <h2>こんな<b class="underline">現場</b>に対応してきました</h2>
+    </div>
+    <div class="case-grid">
+      <div class="case-card">
+        <div class="case-img">🏘️</div>
+        <div class="case-body">
+          <span class="case-tag">狭小地</span>
+          <h3>隣家との隙間 35cm の住宅</h3>
+          <p>3社に断られた現場。一側足場専用の細幅部材で対応。外壁塗装工事を予定通り着工できました。</p>
+        </div>
+      </div>
+      <div class="case-card">
+        <div class="case-img">🏠</div>
+        <div class="case-body">
+          <span class="case-tag">部分施工</span>
+          <h3>外壁1面だけの修繕</h3>
+          <p>家全体の見積もりが120万円だったところ、必要な1面のみで45万円に。施主様も大変満足。</p>
+        </div>
+      </div>
+      <div class="case-card">
+        <div class="case-img">🚚</div>
+        <div class="case-body">
+          <span class="case-tag">緊急対応</span>
+          <h3>翌日着工の緊急工事</h3>
+          <p>台風被害で雨漏り発生。元請け様からの緊急依頼に、翌日朝から組立開始。3日で工事完了。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FLOW -->
+<section class="features" id="flow" style="background: var(--bg-warm);">
+  <div class="container">
+    <div class="section-title">
+      <div class="en">FLOW</div>
+      <h2>ご依頼から<b class="underline">着工までの流れ</b></h2>
+    </div>
+    <div class="flow-list">
+      <div class="flow-item">
+        <div class="flow-num">
+          <div class="label">STEP</div>
+          <div class="num">01</div>
+        </div>
+        <div class="flow-body">
+          <h3>LINE で現場写真を送るだけ <span class="badge">最速</span></h3>
+          <p>電話が苦手な方も大丈夫。LINE@で現場の写真と簡単な状況をお送りいただければ、当日中に概算をお伝えします。24時間受付OK。</p>
+        </div>
+      </div>
+      <div class="flow-item">
+        <div class="flow-num">
+          <div class="label">STEP</div>
+          <div class="num">02</div>
+        </div>
+        <div class="flow-body">
+          <h3>現地調査・正式お見積もり</h3>
+          <p>必要に応じて現地調査に伺います。狭小地の場合、現地での実測が重要です。正式お見積もりも無料。</p>
+        </div>
+      </div>
+      <div class="flow-item">
+        <div class="flow-num">
+          <div class="label">STEP</div>
+          <div class="num">03</div>
+        </div>
+        <div class="flow-body">
+          <h3>ご契約・日程確定 <span class="badge">最短翌日</span></h3>
+          <p>お見積りにご納得いただけたら、ご契約。緊急の場合は最短翌日着工も可能です。</p>
+        </div>
+      </div>
+      <div class="flow-item">
+        <div class="flow-num">
+          <div class="label">STEP</div>
+          <div class="num">04</div>
+        </div>
+        <div class="flow-body">
+          <h3>足場 組立・施工</h3>
+          <p>経験豊富な鳶職人チームが、安全第一で施工。狭小地ほど、職人の腕が光ります。</p>
+        </div>
+      </div>
+      <div class="flow-item">
+        <div class="flow-num">
+          <div class="label">STEP</div>
+          <div class="num">05</div>
+        </div>
+        <div class="flow-body">
+          <h3>解体・撤去・お支払い</h3>
+          <p>工事完了後、足場を丁寧に解体・撤去。お支払いは現金・銀行振込・クレジット決済対応。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AREA -->
+<section class="area-section" id="area">
+  <div class="container">
+    <div class="section-title">
+      <div class="en">SERVICE AREA</div>
+      <h2><b>関東一円</b>に対応しています</h2>
+    </div>
+    <div class="area-main">
+      <div class="main-area">🏗 埼玉県加須市・関東一円 対応</div>
+      <div class="main-detail">急ぎの場合は最短翌日着工可。エリア外もまずはご相談ください。</div>
+    </div>
+    <div class="area-sub">
+      <div class="area-item">埼玉県</div>
+      <div class="area-item">東京都</div>
+      <div class="area-item">神奈川県</div>
+      <div class="area-item">千葉県</div>
+      <div class="area-item">茨城県</div>
+      <div class="area-item">栃木県</div>
+      <div class="area-item">群馬県</div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="container">
+    <div class="section-title">
+      <div class="en">FAQ</div>
+      <h2>よくある<b class="underline">ご質問</b></h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">どのくらい狭くても組めますか？</div>
+        <div class="faq-a">隣家との隙間が <b>30cm 以上</b> あれば、ほとんどのケースで組立可能です。20cm 台でも対応できる場合があるので、まずは現場写真を LINE で送ってご相談ください。</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">通常の足場との料金差は？</div>
+        <div class="faq-a">必要な面だけを組むため、 <b>家全体を囲む通常の足場と比較して30〜50%安く</b> なるケースが多いです。具体的な金額は現場の状況により異なるため、お見積もりをお出しします。</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">元請けからの依頼にも対応しますか？</div>
+        <div class="faq-a">もちろんです。むしろ <b>元請け様・工務店様からのご依頼が中心</b> です。狭小地・難所で組み手に困っている場合、ぜひお声がけください。</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">急ぎでも対応してもらえますか？</div>
+        <div class="faq-a">空き状況によりますが、 <b>最短で翌日着工</b> も可能です。LINE で「急ぎ」とお伝えいただければ、優先的に対応いたします。</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">建設業の許可はありますか？</div>
+        <div class="faq-a">親会社の株式会社N-stageは <b>とび・土工工事業の建設業許可を取得済み</b> です。労災対応・損害賠償保険も完備しております。</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">お見積もりは無料ですか？</div>
+        <div class="faq-a">はい、お見積もり・ご相談は <b>完全無料</b> です。LINE で写真を送るだけでも概算可能なので、お気軽にどうぞ。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+  <div class="container">
+    <h2><b>「断られた現場」</b>こそ、まずはご相談ください</h2>
+    <p>LINE で写真を送るだけ。24時間受付・通話無料・お見積もり無料</p>
+    <div class="cta-row">
+      <a href="tel:09012677888" class="cta-tel">
+        <span class="num">☎ 090-1267-7888</span>
+        <span class="sub">24時間受付・通話無料</span>
+      </a>
+      <a href="https://lin.ee/88uOa6O" target="_blank" rel="noopener" class="cta-line">
+        <span class="num">💬 LINE@で写真送信</span>
+        <span class="sub">24時間受付・即日見積もり</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- Parent Site Link -->
+<section class="parent-banner">
+  <div class="label">PARENT COMPANY</div>
+  <h2>通常の足場工事は<br><b style="color:var(--accent);">株式会社N-stage</b> 親サイトへ</h2>
+  <p>大型現場・マンション・ビルなどの通常の足場工事は、親会社の株式会社N-stageが対応いたします。鳶-1グランプリ優勝経験の職人による安心・安全・高品質な施工をお届けします。</p>
+  <a href="https://n-stage.company/" target="_blank" rel="noopener" class="parent-link-btn">
+    株式会社N-stage 公式サイトへ ↗
+  </a>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-info">
+        <a href="#" class="logo">
+          <img src="logo.png" alt="N-stage">
+        </a>
+        <p style="margin-top: 12px;">
+          <b style="color:#FFD180;">一側足場 専門部門</b><br>
+          狭小地・難所の足場工事に特化し、関東一円で活動しています。
+        </p>
+        <p style="margin-top: 12px;">
+          📞 090-1267-7888<br>
+          📍 埼玉県加須市（株式会社N-stage本社）
+        </p>
+      </div>
+      <div>
+        <h4>サービス</h4>
+        <ul>
+          <li><a href="#features">一側足場 とは</a></li>
+          <li><a href="#why">選ばれる理由</a></li>
+          <li><a href="#case">対応事例</a></li>
+          <li><a href="#flow">ご依頼の流れ</a></li>
+          <li><a href="#area">対応エリア</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>お問い合わせ</h4>
+        <ul>
+          <li><a href="https://lin.ee/88uOa6O" target="_blank" rel="noopener">💬 LINE@で相談</a></li>
+          <li><a href="tel:09012677888">📞 電話する</a></li>
+          <li><a href="#faq">よくある質問</a></li>
+          <li><a href="https://n-stage.company/" target="_blank" rel="noopener">親サイトへ ↗</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      © 2026 株式会社N-stage 一側足場専門サイト All Rights Reserved.
+    </div>
+  </div>
+</footer>
+
+<!-- Floating mobile CTA -->
+<div class="floating-cta">
+  <a href="tel:09012677888" class="tel">📞 電話する</a>
+  <a href="https://lin.ee/88uOa6O" target="_blank" rel="noopener" class="line">💬 LINE@相談</a>
+</div>
+
+<script>
+  function toggleFaq(el) { el.parentElement.classList.toggle('open'); }
+  function toggleMenu() {
+    const nav = document.querySelector('nav');
+    nav.style.display = nav.style.display === 'block' ? 'none' : 'block';
+  }
+</script>
+
+</body>
+</html>
